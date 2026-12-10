@@ -1,0 +1,21 @@
+{
+  "user": "fabriciolelis",
+  "featured": {
+    "repo": "awslabs/virtual-engineering-workbench",
+    "intro": "a platform that deploys self-service engineering workbenches on AWS.",
+    "highlights": [
+      "**Deploy:** deployment into an existing VPC, a `--diff` preview of CDK changes summarised as one table, and multi-region deploy and destroy.",
+      "**Image pipeline:** Image Builder build logs kept in S3 with a retention rule, clearer test failures, and m7i defaults that more regions offer.",
+      "**Publishing:** shared AMIs mapped and keyed by region, an SSH key for the default workbench template, and a check that rejects a volume smaller than the AMI's root volume.",
+      "**Platform:** runtime resource tagging, frontend Lambdas on Node.js 26, and login dialog fixes."
+    ],
+    "recent": 5
+  },
+  "exclude_repos": ["caitanojunior/nutrition_app"],
+  "notes": {
+    "foxglove/helm-charts": "proxy configuration for primary site templates",
+    "CloudCompare/CloudCompare": "Brazilian Portuguese translation of the main window, and a main-window dialog change",
+    "hashicorp/terraform-provider-aws#51572": "`enable_tls_key_exchange_header` for `aws_lb`",
+    "anchore/syft#5628": "detect the Rust standard library without the clang LLVM producer string"
+  }
+}

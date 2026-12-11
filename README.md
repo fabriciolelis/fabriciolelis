@@ -55,9 +55,9 @@ Secrets in HashiCorp Vault, hardened container images and security scanning in p
 
 Also merged: [CloudCompare/CloudCompare](https://github.com/CloudCompare/CloudCompare/pulls?q=is%3Apr+is%3Amerged+author%3Afabriciolelis) (2 PRs: Brazilian Portuguese translation of the main window, and a main-window dialog change) and [foxglove/helm-charts #106](https://github.com/foxglove/helm-charts/pull/106) (proxy configuration for primary site templates).
 
-In review: [hashicorp/terraform-provider-aws #51572](https://github.com/hashicorp/terraform-provider-aws/pull/51572) (`enable_tls_key_exchange_header` for `aws_lb`) and [anchore/syft #5628](https://github.com/anchore/syft/pull/5628) (detect the Rust standard library without the clang LLVM producer string).
+In review: [awslabs/virtual-engineering-workbench #289](https://github.com/awslabs/virtual-engineering-workbench/pull/289) (fix: apply the review notes on #255, #254 and #149), [awslabs/virtual-engineering-workbench #288](https://github.com/awslabs/virtual-engineering-workbench/pull/288) (fix(packaging): clear the test failure reason on every version status write), [awslabs/virtual-engineering-workbench #287](https://github.com/awslabs/virtual-engineering-workbench/pull/287) (fix(packaging): log each component test instance id before its row is written), [hashicorp/terraform-provider-aws #51572](https://github.com/hashicorp/terraform-provider-aws/pull/51572) (`enable_tls_key_exchange_header` for `aws_lb`) and [anchore/syft #5628](https://github.com/anchore/syft/pull/5628) (detect the Rust standard library without the clang LLVM producer string).
 
-<sub class="synced">Updated from GitHub on 2026-12-10.</sub>
+<sub class="synced">Updated from GitHub on 2026-12-11.</sub>
 <!-- oss:end -->
 
 ---
